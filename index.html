@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Restaurant</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: #fff;
+}
+
+/* NAVBAR */
+header {
+    background: #000;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: gold;
+}
+
+nav a {
+    color: #fff;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: gold;
+}
+
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h2 {
+    font-size: 50px;
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* MENU */
+.menu {
+    padding: 50px;
+    text-align: center;
+}
+
+.menu h2 {
+    margin-bottom: 30px;
+    color: gold;
+}
+
+.foods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.food {
+    background: #222;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.food:hover {
+    transform: scale(1.05);
+}
+
+.food img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.food h3 {
+    padding: 10px;
+}
+
+.food p {
+    padding-bottom: 10px;
+    color: gold;
+}
+
+/* ABOUT */
+.about {
+    padding: 50px;
+    text-align: center;
+    background: #1a1a1a;
+}
+
+/* CONTACT */
+.contact {
+    padding: 50px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    background: gold;
+    border: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #000;
+    text-align: center;
+    padding: 20px;
+}
+.menu-btn {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Luxury Restaurant</h1>
+    <nav>
+        <a href="#">Bosh sahifa</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">Biz haqimizda</a>
+        <a href="#contact">Aloqa</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Eng Mazali Taomlar Shu Yerda</h2>
+</section>
+
+<section class="menu" id="menu">
+    <h2>Bizning Menu</h2>
+    <div class="foods">
+
+        <!-- 20+ TAOM -->
+        <div class="food"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZA7OsV0DSUGJq_iUeAXHiRoHbTPBUSvPByw&s"><h3>Osh</h3><p>25 000 so'm</p></div>
+        <div class="food"><img src="https://www.spendwithpennies.com/wp-content/uploads/2023/07/Steak-Kabob-Marinade-SpendWithPennies-34-1024x1536.jpg"><h3>Kabob</h3><p>30 000 so'm</p></div>
+        <div class="food"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT__tHExHUOz_PyotfcDNbZC8xcYghnWNzFag&s"><h3>Lag'mon</h3><p>28 000 so'm</p></div>
+        <div class="food"><img src="https://previews.123rf.com/images/fanfo/fanfo1401/fanfo140100326/25371814-kovurma-shorva-traditional-uzbek-soup-shurpa.jpg"><h3>Shorva</h3><p>20 000 so'm</p></div>
+        <div class="food"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmseDBdmh2ZDpwVHyvjvqEb5PWC7S3iAFQVA&s"><h3>Pitsa</h3><p>45 000 so'm</p></div>
+        <div class="food"><img src="https://assets.bonappetit.com/photos/5b919cb83d923e31d08fed17/1:1/w_2560%2Cc_limit/basically-burger-1.jpg"><h3>Burger</h3><p>35 000 so'm</p></div>
+        <div class="food"><img src="https://arborio.ru/wordpress/wp-content/uploads/2023/02/steak-1.jpg"><h3>Steyk</h3><p>70 000 so'm</p></div>
+        <div class="food"><img src="https://www.eatingwell.com/thmb/xzR1INWu-qKNgOqwG4cIMERqsMo=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/eat-the-rainbow-chopped-salad-with-basil-mozzarella-beauty-184-278133-4000x4000-ef8f3f0ad7134d2b860c51f5e7b38ce5.jpg"><h3>Salat</h3><p>18 000 so'm</p></div>
+        <div class="food"><img src="https://yuz.uz/file/news/29dfdd936bcc7b71881b4495d1988d14.jpg"><h3>Baliq</h3><p>50 000 so'm</p></div>
+        <div class="food"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY_BC6_LZWpkkneGehYOLBsBHrFx7Jr_LUcQ&s"><h3>Pasta</h3><p>40 000 so'm</p></div>
+        <div class="food"><img src="https://storage.kun.uz/source/files/2016novdec/tnb1.jpg"><h3>Tovuq</h3><p>32 000 so'm</p></div>
+        <div class="food"><img src="https://zira.uz/wp-content/uploads/2019/04/ris-po-turecki-1024x683.jpg"><h3>Guruch</h3><p>22 000 so'm</p></div>
+        <div class="food"><img src="https://petersfoodadventures.com/wp-content/uploads/2016/05/Manti-2.png"><h3>Manti</h3><p>26 000 so'm</p></div>
+        <div class="food"><img src="https://resto.uz/data/news/9/v-nashem-menyu-norin-854.jpg"><h3>Norin</h3><p>30 000 so'm</p></div>
+        <div class="food"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxHZM-OcUzRB9_sVpJrdP4sfLAe_9j5WIjxg&s"><h3>Non</h3><p>5 000 so'm</p></div>
+        <div class="food"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq6UKm9L853SuH7bB-6K1rrJcmHxgut-JZSw&s"><h3>Desert</h3><p>20 000 so'm</p></div>
+        <div class="food"><img src="https://odam.uz/public/upload/media/entries/2019-07/01/1937-1-828d744411b4b0d2c31503fc082ce6b1.jpg"><h3>Muzqaymoq</h3><p>15 000 so'm</p></div>
+        <div class="food"><img src="https://thumbs.dreamstime.com/b/coffee-cup-cafe-latte-beans-32206081.jpg"><h3>Kofe</h3><p>12 000 so'm</p></div>
+        <div class="food"><img src="https://oziqovqat.com/uploads/products/3513/YZGtNxCccvms.jpg"><h3>Choy</h3><p>8 000 so'm</p></div>
+        <div class="food"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMXxaw5a__8PlLZ73QqDwcKtwQHxG2Ab7ttg&s"><h3>Sharbat</h3><p>10 000 so'm</p></div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>Biz haqimizda</h2>
+    <p>Bizning restoran sizga eng mazali va sifatli taomlarni taklif qiladi. Atmosfera zamonaviy va qulay.</p>
+</section>
+
+
+<section class="contact" id="contact">
+    <h2>Aloqa</h2>
+    <p>Telefon: +998 88 771 61 00</p>
+    <button onclick="order()">Buyurtma berish</button>
+</section>
+
+<footer>
+    <p>© 2026 Luxury Restaurant</p>
+</footer>
+
+<script>
+function order() {
+    alert("Buyurtmangiz qabul qilindi!");
+}
+</script>
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+</body>
+</html>
